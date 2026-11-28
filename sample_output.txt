@@ -1,0 +1,18 @@
+STUDENT MARKS MATRIX
+[88, 76, 91]
+[65, 58, 72]
+[92, 89, 95]
+[45, 52, 60]
+
+STUDENT TOTALS
+Asha Total: 255 Average: 85.0
+Balu Total: 195 Average: 65.0
+Chitra Total: 276 Average: 92.0
+Deepak Total: 157 Average: 52.33
+
+SUBJECT AVERAGES
+Python : 72.5
+Maths : 68.75
+English : 79.5
+
+TOP PERFORMER: Chitra with 276 marks

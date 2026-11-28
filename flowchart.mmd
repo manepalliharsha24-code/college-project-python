@@ -1,0 +1,9 @@
+flowchart TD
+    A([Start]) --> B[Read / prepare input data]
+    B --> C[Validate input values]
+    C --> D{Input valid?}
+    D -- No --> E[Display validation message]
+    D -- Yes --> F[Process data using Python concepts]
+    E --> G[Display final report]
+    F --> G
+    G --> H([End])
